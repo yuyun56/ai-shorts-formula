@@ -10,12 +10,20 @@ to output/entry.txt).
 
 import os
 
-ENTRY = (
+# The formula, in its four locks. Each part is written the way it is
+# spoken about in the README: hook, captions, retention, tool chain.
+HOOK = (
     "HOOK 0-2s: blurred bal.; 'My AI farmed overnight: one failed'; "
-    "loop=which. CAPS: word-by-word Anton lower 3rd; yellow numbers/$=attn. "
-    "RET: rehook/7s;0-3 alarm/balance up;3-15 log @2,3:30,5;15-23 fail;"
-    "23-30 reveal+next Q; end=start. TOOLS: Gen-4 9:16, ElevenLabs Adam 1.05, CapCut"
+    "loop=which."
 )
+CAPTIONS = "CAPS: word-by-word Anton lower 3rd; yellow numbers/$=attn."
+RETENTION = (
+    "RET: rehook/7s;0-3 alarm/balance up;3-15 log @2,3:30,5;15-23 fail;"
+    "23-30 reveal+next Q; end=start."
+)
+TOOLS = "TOOLS: Gen-4 9:16, ElevenLabs Adam 1.05, CapCut"
+
+ENTRY = " ".join((HOOK, CAPTIONS, RETENTION, TOOLS))
 
 MIN_CHARS = 1
 MAX_CHARS = 280
